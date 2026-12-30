@@ -1,0 +1,40 @@
+{"lang": "en", "q": "Can I see the code behind the demos?", "answer": [["/demos/", "open source"], ["/demos/support-triage/", "Code, configs"], ["/demos/pii-redaction/", "Code, configs"], ["/demos/semantic-search/", "Code, configs"], ["/demos/recommendations/", "Code, data pipeline"], ["/demos/demand-forecasting/", "Code, data pipeline"]]}
+{"lang": "en", "q": "Will my data be shared with third parties?", "answer": [["/services/", "Where possible the work runs in your environment"], ["/privacy/", "Cloudflare and Google may process"], ["/privacy/", "If you write or book a call"]]}
+{"lang": "en", "q": "Who owns the model after the project?", "answer": [["/services/", "Your data and the trained model stay yours"], ["/services/", "The model running in your infrastructure"]]}
+{"lang": "en", "q": "Do I have to pay licence fees afterwards?", "answer": [["/services/", "No licence fees"]]}
+{"lang": "en", "q": "How long does it take to replace our classifier?", "answer": [["/services/", "A fine-tuned model trained on your data"]]}
+{"lang": "en", "q": "What happens when the model gets worse over time?", "answer": [["/services/", "Monitoring and monthly retraining"]]}
+{"lang": "en", "q": "How many years of sales history do you need for forecasting?", "answer": [["/services/", "For a classifier, examples of your messages"]]}
+{"lang": "en", "q": "Is there a free consultation?", "answer": [["/contact/", "Pick a time that suits you"], ["/", "Book a 30-min call"]]}
+{"lang": "en", "q": "How do I contact you by email?", "answer": [["/contact/", "hello@balticml.eu"], ["/privacy/", "Mikołaj Synak, Gdańsk, Poland"]]}
+{"lang": "en", "q": "Where is the company located?", "answer": [["/about/", "Baltic ML is run by Mikołaj Synak"], ["/", "Baltic ML is Mikołaj Synak"], ["/privacy/", "Mikołaj Synak, Gdańsk, Poland"]]}
+{"lang": "en", "q": "What is the founder's background?", "answer": [["/about/", "Baltic ML is run by Mikołaj Synak"], ["/about/", "Published in Nature"]]}
+{"lang": "en", "q": "Do you track visitors with cookies?", "answer": [["/privacy/", "This site sets no cookies"], ["/privacy/", "Pages are served by Cloudflare"]]}
+{"lang": "en", "q": "Can I ask you to delete my personal data?", "answer": [["/privacy/", "You can ask to see, correct, delete"]]}
+{"lang": "en", "q": "Does the redaction demo send my text anywhere?", "answer": [["/demos/pii-redaction/", "The text is checked on this page"], ["/privacy/", "The demos run in your browser"]]}
+{"lang": "en", "q": "How accurate is the personal data redaction?", "answer": [["/demos/pii-redaction/", "Of the personal details in 60 hand-written messages"], ["/demos/pii-redaction/", "Qwen 2.5 7B, asked to list"]]}
+{"lang": "en", "q": "Which languages does the support ticket demo understand?", "answer": [["/demos/support-triage/", "any of ten languages"], ["/demos/support-triage/", "machine-translated into nine more languages"]]}
+{"lang": "en", "q": "How much does it cost to run a small model compared with an LLM?", "answer": [["/demos/support-triage/", "Per million messages on an ordinary server"], ["/demos/support-triage/", "On four CPU threads the model takes"], ["/", "A small model trained for that job is cheaper"]]}
+{"lang": "en", "q": "How good is the demand forecast?", "answer": [["/demos/demand-forecasting/", "Average forecast error"], ["/demos/demand-forecasting/", "Exponential smoothing: 11.9% error"]]}
+{"lang": "en", "q": "What data was the forecasting demo trained on?", "answer": [["/demos/demand-forecasting/", "Real data: daily visitors"], ["/demos/demand-forecasting/", "Two years of daily visitor counts"]]}
+{"lang": "en", "q": "How do the product recommendations work?", "answer": [["/demos/recommendations/", "Bestsellers, \"bought together\""], ["/demos/recommendations/", "Load a real order"], ["/services/", "learnt from your own orders"]]}
+{"lang": "en", "q": "Can you keep customer data out of ChatGPT?", "answer": [["/services/", "A small model that finds names, addresses"], ["/demos/pii-redaction/", "Press Redact"]]}
+{"lang": "en", "q": "Where does the model run, in your cloud or ours?", "answer": [["/services/", "Everything is deployed in your cloud"], ["/services/", "Where possible the work runs in your environment"], ["/", "Built on your data, running on your own systems"]]}
+{"lang": "en", "q": "Is the audit price negotiable or fixed?", "answer": [["/services/", "1 week · fixed price, from €2,000"], ["/services/", "Builds are quoted at a fixed price"], ["/services/", "Fixed scope. Fixed price."]]}
+{"lang": "en", "q": "What should I prepare before our first call?", "answer": [["/contact/", "It helps to mention roughly"], ["/contact/", "No preparation needed"]]}
+{"lang": "pl", "q": "Ile trwa wdrożenie prognozowania popytu?", "answer": [["/services/", "Honest baselines first"]]}
+{"lang": "pl", "q": "Czy dostanę kod źródłowy modelu?", "answer": [["/services/", "The model running in your infrastructure"]]}
+{"lang": "pl", "q": "Jak się z wami skontaktować?", "answer": [["/contact/", "hello@balticml.eu"], ["/contact/", "Pick a time that suits you"], ["/privacy/", "Mikołaj Synak, Gdańsk, Poland"]]}
+{"lang": "pl", "q": "Czy strona używa ciasteczek?", "answer": [["/privacy/", "This site sets no cookies"]]}
+{"lang": "de", "q": "Wie lange dauert ein Kostenaudit?", "answer": [["/services/", "1 week · fixed price, from €2,000"], ["/", "Start with a one-week cost audit"]]}
+{"lang": "de", "q": "Wem gehört das Modell am Ende?", "answer": [["/services/", "Your data and the trained model stay yours"], ["/services/", "The model running in your infrastructure"]]}
+{"lang": "fr", "q": "Où sont traitées mes données ?", "answer": [["/services/", "Where possible the work runs in your environment"], ["/privacy/", "Cloudflare and Google may process"]]}
+{"lang": "es", "q": "¿Firman un acuerdo de confidencialidad?", "answer": [["/services/", "Yes, before you share any data"]]}
+{"lang": "en", "q": "Do you build mobile apps?", "answer": null}
+{"lang": "en", "q": "What's your favourite football team?", "answer": null}
+{"lang": "en", "q": "Can you design a logo for my bakery?", "answer": null}
+{"lang": "en", "q": "How do I reset my router?", "answer": null}
+{"lang": "en", "q": "Do you offer SEO services?", "answer": null}
+{"lang": "pl", "q": "Jaka będzie pogoda w weekend?", "answer": null}
+{"lang": "de", "q": "Verkaufen Sie gebrauchte Autos?", "answer": null}
+{"lang": "fr", "q": "Quelle est la meilleure recette de crêpes ?", "answer": null}

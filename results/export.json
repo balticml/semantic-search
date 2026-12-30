@@ -1,0 +1,123 @@
+{
+  "run": "runs/20261107-081145-minilm-l12-12ep-site4",
+  "model": {
+    "id": "balticml/multilingual-minilm-shop-search",
+    "revision": "v1.1.0"
+  },
+  "vocab": [
+    250002,
+    63536
+  ],
+  "top": 60000,
+  "params": 46037376,
+  "quantized": {
+    "matmul": 72,
+    "gather": 3
+  },
+  "size_mb": {
+    "model.onnx": 183.8,
+    "model_quantized.onnx": 46.7,
+    "tokenizer.json": 2.5
+  },
+  "index_mb": 1.85,
+  "int8_vs_pytorch_cosine": {
+    "min": 0.9123679995536804,
+    "mean": 0.9992126226425171
+  },
+  "browser_scores": {
+    "en": {
+      "n": 80,
+      "hit": 0.975,
+      "precision": 0.67,
+      "mrr": 0.8626190476190476,
+      "need": {
+        "n": 50,
+        "hit": 0.96,
+        "precision": 0.648,
+        "mrr": 0.8245238095238094
+      },
+      "words": {
+        "n": 30,
+        "hit": 1.0,
+        "precision": 0.7066666666666667,
+        "mrr": 0.9261111111111112
+      }
+    },
+    "pl": {
+      "n": 80,
+      "hit": 0.9,
+      "precision": 0.51875,
+      "mrr": 0.629796626984127,
+      "need": {
+        "n": 50,
+        "hit": 0.98,
+        "precision": 0.562,
+        "mrr": 0.6972936507936508
+      },
+      "words": {
+        "n": 30,
+        "hit": 0.7666666666666667,
+        "precision": 0.44666666666666666,
+        "mrr": 0.5173015873015873
+      }
+    },
+    "de": {
+      "n": 80,
+      "hit": 0.8375,
+      "precision": 0.52,
+      "mrr": 0.6696329365079365,
+      "need": {
+        "n": 50,
+        "hit": 0.88,
+        "precision": 0.562,
+        "mrr": 0.7268571428571429
+      },
+      "words": {
+        "n": 30,
+        "hit": 0.7666666666666667,
+        "precision": 0.45,
+        "mrr": 0.5742592592592592
+      }
+    },
+    "fr": {
+      "n": 80,
+      "hit": 0.8875,
+      "precision": 0.55375,
+      "mrr": 0.6805505952380952,
+      "need": {
+        "n": 50,
+        "hit": 0.96,
+        "precision": 0.5920000000000001,
+        "mrr": 0.7055476190476191
+      },
+      "words": {
+        "n": 30,
+        "hit": 0.7666666666666667,
+        "precision": 0.49,
+        "mrr": 0.638888888888889
+      }
+    },
+    "es": {
+      "n": 80,
+      "hit": 0.8625,
+      "precision": 0.545,
+      "mrr": 0.6921478174603174,
+      "need": {
+        "n": 50,
+        "hit": 0.9,
+        "precision": 0.56,
+        "mrr": 0.716047619047619
+      },
+      "words": {
+        "n": 30,
+        "hit": 0.8,
+        "precision": 0.52,
+        "mrr": 0.6523148148148148
+      }
+    }
+  },
+  "latency_ms_cpu_4_threads": 1.78,
+  "query_prefix": "",
+  "doc_prefix": "",
+  "pooling": "mean"
+}

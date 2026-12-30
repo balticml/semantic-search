@@ -1,0 +1,6 @@
+name: e5-small-5ep
+base: e5-small
+epochs: 5
+lr: 3.0e-5
+batch_size: 128
+temperature: 0.05

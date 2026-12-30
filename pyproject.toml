@@ -1,0 +1,107 @@
+[project]
+name = "semantic-search"
+version = "1.1.2"
+description = "Product search by meaning in many languages: a small multilingual sentence-embedding model against keyword search (BM25) on a real shop catalogue, exported to ONNX for the browser."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11,<3.13"
+authors = [{ name = "Mikołaj Synak", email = "mikolaj.synak@balticml.eu" }]
+keywords = ["semantic-search", "sentence-embeddings", "bm25", "multilingual", "onnx", "transformers.js"]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Private :: Do Not Upload",
+]
+dependencies = [
+    "torch>=2.8",
+    "transformers>=4.57,<5",
+    "numpy>=1.26,<3",
+    "pyyaml>=6",
+    "onnx>=1.17",
+    "onnxruntime>=1.20",
+    "httpx>=0.27",
+]
+
+[project.urls]
+Repository = "https://github.com/balticml/semantic-search"
+Demo = "https://balticml.eu/demos/semantic-search/"
+
+[project.scripts]
+search-synth = "semantic_search.synth:main"
+search-pool = "semantic_search.pool:main"
+search-train = "semantic_search.train:main"
+search-eval = "semantic_search.evaluate:main"
+search-export = "semantic_search.export:main"
+search-site-index = "semantic_search.site:main"
+search-ask = "semantic_search.ask:main"
+search-site-synth = "semantic_search.site_synth:main"
+search-report = "semantic_search.report:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/semantic_search"]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.8",
+    "pre-commit>=4",
+    "mypy>=2.4",
+    "types-pyyaml>=6",
+]
+
+# torch always comes from the CUDA 12.8 index (required for Blackwell / RTX 50xx).
+# CPU-only machines and CI:
+# `uv sync --no-install-package torch` then
+# `uv pip install torch --index-url https://download.pytorch.org/whl/cpu`.
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F", "I", "N", "UP", "B", "C4", "SIM", "RET", "PIE", "PT", "PTH", "ARG", "PL",
+    "D", "RUF",
+]
+ignore = [
+    "D1",       # docstrings where they say more than the name, not on every function
+    "D401",     # docstrings describe what a function returns, e.g. "The run directory ..."
+    "PLR2004",  # domain constants stay in place where they are named in the docstring
+    "PLC0415",  # slow or optional imports (torch, onnxruntime) where they are used
+    "RUF001", "RUF002", "RUF003",  # en dashes and multiplication signs in prose are intended
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "pep257"
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src", "tests", "scripts"]
+strict = true
+warn_unreachable = true
+untyped_calls_exclude = ["transformers"]
+
+[[tool.mypy.overrides]]
+module = ["onnxruntime.*", "tokenizers.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-q", "--strict-markers", "--strict-config"]
+xfail_strict = true

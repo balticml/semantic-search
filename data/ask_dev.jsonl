@@ -1,0 +1,36 @@
+{"lang": "en", "q": "Do you sign an NDA?", "answer": [["/services/", "Yes, before you share any data"]]}
+{"lang": "en", "q": "How much is the audit?", "answer": [["/services/", "1 week · fixed price, from €2,000"], ["/", "Start with a one-week cost audit"]]}
+{"lang": "en", "q": "Where does my data go?", "answer": [["/services/", "Where possible the work runs in your environment"], ["/privacy/", "The demos run in your browser"]]}
+{"lang": "en", "q": "What data do you need from us?", "answer": [["/services/", "For a classifier, examples of your messages"]]}
+{"lang": "en", "q": "Is it GDPR compliant?", "answer": [["/services/", "Where possible the work runs in your environment"]]}
+{"lang": "en", "q": "What do we get when the project ends?", "answer": [["/services/", "The model running in your infrastructure"]]}
+{"lang": "en", "q": "What if the small model doesn't work well enough?", "answer": [["/services/", "Then the benchmark shows it"]]}
+{"lang": "en", "q": "How long does a forecasting project take?", "answer": [["/services/", "Honest baselines first"]]}
+{"lang": "en", "q": "Can you build product recommendations for my shop?", "answer": [["/services/", "learnt from your own orders"], ["/demos/recommendations/", "Load a real order"]]}
+{"lang": "en", "q": "Do you keep the model up to date after launch?", "answer": [["/services/", "Monitoring and monthly retraining"]]}
+{"lang": "en", "q": "Who runs Baltic ML?", "answer": [["/about/", "Baltic ML is run by Mikołaj Synak"], ["/", "Baltic ML is Mikołaj Synak"], ["/privacy/", "Mikołaj Synak, Gdańsk, Poland"]]}
+{"lang": "en", "q": "Where are you based?", "answer": [["/about/", "Baltic ML is run by Mikołaj Synak"], ["/", "Baltic ML is Mikołaj Synak"], ["/privacy/", "Mikołaj Synak, Gdańsk, Poland"]]}
+{"lang": "en", "q": "How do I book a call?", "answer": [["/contact/", "Pick a time that suits you"], ["/", "Book a 30-min call"]]}
+{"lang": "en", "q": "What is your email address?", "answer": [["/contact/", "hello@balticml.eu"], ["/privacy/", "Mikołaj Synak, Gdańsk, Poland"]]}
+{"lang": "en", "q": "Does the site use cookies?", "answer": [["/privacy/", "This site sets no cookies"]]}
+{"lang": "en", "q": "Can you replace our ChatGPT classifier with something cheaper?", "answer": [["/services/", "A fine-tuned model trained on your data"], ["/", "Most of those calls are one simple"]]}
+{"lang": "en", "q": "Can you hide customer names before we use ChatGPT?", "answer": [["/services/", "A small model that finds names, addresses"], ["/demos/pii-redaction/", "Press Redact"]]}
+{"lang": "en", "q": "Is the price fixed?", "answer": [["/services/", "Fixed scope. Fixed price."], ["/services/", "1 week · fixed price, from €2,000"], ["/services/", "Builds are quoted at a fixed price"], ["/", "Start with a one-week cost audit"]]}
+{"lang": "en", "q": "Are the demos open source?", "answer": [["/demos/", "open source"]]}
+{"lang": "en", "q": "Do the demos send my text to a server?", "answer": [["/privacy/", "The demos run in your browser"], ["/demos/pii-redaction/", "The text is checked on this page"]]}
+{"lang": "en", "q": "How accurate is the support ticket sorting?", "answer": [["/demos/support-triage/", "Of 160 hand-written customer messages"]]}
+{"lang": "en", "q": "Is he certified?", "answer": [["/about/", "Google Cloud certified"]]}
+{"lang": "pl", "q": "Czy podpisujecie NDA?", "answer": [["/services/", "Yes, before you share any data"]]}
+{"lang": "pl", "q": "Ile kosztuje audyt?", "answer": [["/services/", "1 week · fixed price, from €2,000"], ["/", "Start with a one-week cost audit"]]}
+{"lang": "pl", "q": "Gdzie trafiają moje dane?", "answer": [["/services/", "Where possible the work runs in your environment"], ["/privacy/", "The demos run in your browser"]]}
+{"lang": "de", "q": "Unterschreiben Sie eine Geheimhaltungsvereinbarung?", "answer": [["/services/", "Yes, before you share any data"]]}
+{"lang": "de", "q": "Was kostet das Audit?", "answer": [["/services/", "1 week · fixed price, from €2,000"], ["/", "Start with a one-week cost audit"]]}
+{"lang": "de", "q": "Wie wird die DSGVO eingehalten?", "answer": [["/services/", "Where possible the work runs in your environment"]]}
+{"lang": "en", "q": "Do you sell shoes?", "answer": null}
+{"lang": "en", "q": "What's the weather in Gdańsk tomorrow?", "answer": null}
+{"lang": "en", "q": "Can you fix my car?", "answer": null}
+{"lang": "en", "q": "Recommend a good pizza place", "answer": null}
+{"lang": "en", "q": "Do you offer mobile app development?", "answer": null}
+{"lang": "en", "q": "What is the capital of France?", "answer": null}
+{"lang": "pl", "q": "Ile kosztuje bilet na pociąg do Warszawy?", "answer": null}
+{"lang": "de", "q": "Wie spät ist es?", "answer": null}

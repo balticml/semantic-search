@@ -1,0 +1,17 @@
+{
+  "threshold": 0.46,
+  "dev": {
+    "questions": 36,
+    "answerable": 28,
+    "first_passage_right": 19,
+    "right_passage_in_top_3": 23,
+    "correct_at_threshold": 25
+  },
+  "test": {
+    "questions": 40,
+    "answerable": 32,
+    "first_passage_right": 13,
+    "right_passage_in_top_3": 18,
+    "correct_at_threshold": 18
+  }
+}

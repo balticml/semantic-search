@@ -1,0 +1,38 @@
+{
+  "config": {
+    "name": "e5-small",
+    "base": "e5-small",
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch_size": 128,
+    "temperature": 0.05,
+    "warmup": 0.1,
+    "max_length": 64,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "val_hit10": 0.5221953188054883
+    },
+    {
+      "epoch": 1,
+      "loss": 1.9935659843332627,
+      "val_hit10": 0.66545601291364
+    },
+    {
+      "epoch": 2,
+      "loss": 1.2890664566965664,
+      "val_hit10": 0.6900726392251816
+    },
+    {
+      "epoch": 3,
+      "loss": 1.1904776015702416,
+      "val_hit10": 0.692090395480226
+    }
+  ],
+  "best_epoch": 3,
+  "best_val_hit10": 0.692090395480226,
+  "n_train": 21802,
+  "n_val": 2478
+}

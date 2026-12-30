@@ -1,0 +1,8 @@
+name: minilm-l12-12ep-site2
+base: minilm-l12
+epochs: 12
+lr: 5.0e-5
+batch_size: 128
+temperature: 0.05
+max_length: 128
+site_repeat: 2

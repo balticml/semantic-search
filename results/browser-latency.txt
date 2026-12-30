@@ -1,0 +1,6 @@
+Search by meaning in the browser: the widget's own timer (embed the query, compare it with the
+3,529 catalogue vectors), first 30 English test queries after the model has loaded. Headless
+Chrome, WASM, desktop PC (Windows 11), widget v1.1.0 on the site page, 2026-11-07.
+
+ms, sorted: 32 34 34 34 34 35 35 35 35 35 36 36 36 36 36 36 36 37 37 37 38 38 38 38 39 39 40 41 41 42
+median: 36 ms
